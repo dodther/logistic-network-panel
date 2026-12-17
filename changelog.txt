@@ -1,0 +1,11 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-12-13
+  Features:
+    - Added a separate logistic network contents panel.
+    - Added localized name and description for the quickbar shortcut.
+    - Saved the panel's position when moved and restored it when reopened.
+    - Added 7 to 21 item selector slots per surface across up to 3 rows, with network item counts.
+    - Added Shift+right-click to copy a surface slot layout and Shift+left-click to paste it.
+    - Added persistent surface ordering using the right-side handle and a two-click move.
+    - Optimized refreshes to count only selected items and update one surface at a time.

@@ -1,0 +1,9 @@
+{
+  "name": "logistic-network-panel",
+  "version": "1.0.0",
+  "title": "Logistic Network Panel",
+  "author": "Doser",
+  "description": "A separate quick-access panel showing the contents of logistic networks.",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1"]
+}
